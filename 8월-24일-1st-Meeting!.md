@@ -27,15 +27,17 @@
 const task = {
  id: ,
  taskName: ,
- status: {
-   FINISHED = '완료',
-   ONGOING = '진행중',
-   NOT_STARTED = '시작안함'
-},
+ status: ,
  isImportant: ,
  createdAt: ,
  updatedAt: 
 }
+
+const status = {
+   FINISHED = '완료',
+   ONGOING = '진행중',
+   NOT_STARTED = '시작안함'
+},
 ```
 
 <br/>
