@@ -22,7 +22,7 @@
 
 <br/>
 
-### 2. Todo Data & Status
+### 3. Todo Data & Status
 ```js
 const task = {
  id: ,
@@ -42,7 +42,7 @@ const status = {
 
 <br/>
 
-### 3. Folder Tree
+### 4. Folder Tree
 
 ```html
  📦src
@@ -59,7 +59,7 @@ const status = {
 
 <br/>
 
-### 4. 기능단위로 요약해 역할 분담 (추후 feature, Issue 생성에 용이!)
+### 5. 기능단위로 요약해 역할 분담 (추후 feature, Issue 생성에 용이!)
 
 >**이가은**
 >- Layout, Style
